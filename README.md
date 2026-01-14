@@ -1,10 +1,10 @@
-⚽ Analyse de Données Footballistiques
+# ⚽ Analyse de Données Footballistiques
 
-📋 Présentation du projet
+## 📋 Présentation du projet
 
 Ce projet est une analyse exploratoire de données (EDA) portant sur les statistiques de football. L'objectif était de manipuler des jeux de données réels pour en extraire des insights sur les performances des joueurs et des équipes.
 
-Objectifs principaux :
+# Objectifs principaux :
 
 Nettoyage et préparation de données brutes.
 
@@ -12,7 +12,7 @@ Analyse descriptive des stats clés (Buts, Passes D, xG...).
 
 Visualisation des tendances.
 
-🛠️ Stack Technique
+# 🛠️ Stack Technique
 
 Langage : Python 🐍
 
@@ -26,7 +26,7 @@ numpy : Calculs statistiques.
 
 matplotlib / seaborn : Visualisation de données.
 
-📊 Aperçu de l'analyse
+# 📊 Aperçu de l'analyse
 
 1. Nettoyage des données
 
@@ -42,7 +42,7 @@ Exemple : Comparaison des meilleurs buteurs par ligue.
 
 (Tu peux ajouter ici une ou deux phrases sur ce que tu as trouvé de cool dans ton notebook).
 
-🚀 Comment lancer le projet
+## 🚀 Comment lancer le projet
 
 Cloner le repo :
 
@@ -59,6 +59,6 @@ Lancer Jupyter :
 jupyter notebook
 
 
-👤 Auteur
+# 👤 Auteur
 
 PePeNaKeD - Data Analyst / Engineer en devenir !
