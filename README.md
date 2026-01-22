@@ -61,4 +61,4 @@ jupyter notebook
 
 # 👤 Auteur
 
-PePeNaKeD - Data Analyst / Engineer en devenir !
+Shayaan SHAKHUN - Data Analyst / Engineer en devenir !
